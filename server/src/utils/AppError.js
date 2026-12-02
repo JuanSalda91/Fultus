@@ -2,7 +2,7 @@
 // The error handler uses `isOperational` to tell them apart.
 export class AppError extends Error {
     constructor (message, statusCode = 500, code = `INTERNAL_ERROR`, details) {
-        supper(message);
+        super(message);
         this.name = 'AppError';
         this.statusCode = statusCode;
         this.code = code;  // machine readable code, e.g. 'ticket_not_found'
